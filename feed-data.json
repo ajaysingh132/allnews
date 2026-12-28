@@ -1,14 +1,95 @@
 {
-  "generatedAt": "2026-12-27T20:37:49.245Z",
+  "generatedAt": "2026-12-28T06:13:37.471Z",
   "mode": "free RSS metadata and short descriptions only; no automatic publication",
   "items": [
     {
-      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-      "summary": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+      "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
+      "summary": "India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach. DW has more.",
+      "url": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf",
+      "source": "DW News",
+      "category": "विश्व",
+      "publishedAt": "2026-12-28T05:02:00Z",
+      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
+    },
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "विश्व",
+      "publishedAt": "Mon, 28 Dec 2026 04:52:41 GMT",
+      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
+    },
+    {
+      "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
+      "summary": "Trump said the new legislation aimed at restricting China's access to advanced microchips was \"bad and dangerous\" for the US and its national security.",
+      "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
+      "source": "DW News",
+      "category": "विश्व",
+      "publishedAt": "2026-12-28T04:52:00Z",
+      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "विश्व",
+      "publishedAt": "Mon, 28 Dec 2026 03:37:58 GMT",
+      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
+    },
+    {
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "विश्व",
-      "publishedAt": "Sun, 27 Dec 2026 20:01:39 GMT",
+      "publishedAt": "Mon, 28 Dec 2026 03:10:33 GMT",
+      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
+    },
+    {
+      "title": "Sheikh Hasina arrives at Bangladesh border ahead of planned return",
+      "summary": "Former Bangladeshi Prime Minister Sheikh Hasina has arrived at the Petrapole-Benapole border on the Indian side. Dhaka insists she will be arrested if she enters the country.",
+      "url": "https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475?maca=en-rss-en-all-1573-rdf",
+      "source": "DW News",
+      "category": "विश्व",
+      "publishedAt": "2026-12-28T02:53:00Z",
+      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
+    },
+    {
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "विश्व",
+      "publishedAt": "Mon, 28 Dec 2026 01:13:42 GMT",
+      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
+    },
+    {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "विश्व",
+      "publishedAt": "Sun, 27 Dec 2026 23:05:52 GMT",
+      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
+    },
+    {
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "विश्व",
+      "publishedAt": "Sun, 27 Dec 2026 22:37:54 GMT",
+      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
+    },
+    {
+      "title": "Serbia's student movement declares victory in presidential election",
+      "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
+      "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+      "source": "DW News",
+      "category": "विश्व",
+      "publishedAt": "2026-12-27T20:31:00Z",
       "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
     },
     {
@@ -21,30 +102,12 @@
       "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
     },
     {
-      "title": "Serbia: Student List's Radomir Saicic set to win presidential election",
-      "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
-      "url": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "category": "विश्व",
-      "publishedAt": "2026-12-27T19:13:00Z",
-      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
-    },
-    {
       "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
       "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
       "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "विश्व",
       "publishedAt": "Sun, 27 Dec 2026 19:07:14 GMT",
-      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
-    },
-    {
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "विश्व",
-      "publishedAt": "Sun, 27 Dec 2026 18:18:37 GMT",
       "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
     },
     {
@@ -93,15 +156,6 @@
       "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
     },
     {
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "विश्व",
-      "publishedAt": "Sun, 27 Dec 2026 15:37:15 GMT",
-      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
-    },
-    {
       "title": "Germany news: Police probe homophobic attack at Berlin bar",
       "summary": "After a street attack this week, Berlin police are investigating a second homophobic hate crime. Meanwhile, police probing a blast at a property in North Rhine-Westphalia have found homemade explosives.",
       "url": "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-all-1573-rdf",
@@ -135,6 +189,15 @@
       "source": "BBC World",
       "category": "विश्व",
       "publishedAt": "Sun, 27 Dec 2026 12:01:12 GMT",
+      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
+    },
+    {
+      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+      "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+      "source": "UN News",
+      "category": "अंतरराष्ट्रीय संस्था",
+      "publishedAt": "Sun, 27 Dec 2026 12:00:00 +0000",
       "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
     },
     {
@@ -282,15 +345,6 @@
       "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
     },
     {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "विश्व",
-      "publishedAt": "Sat, 26 Dec 2026 20:45:16 GMT",
-      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
-    },
-    {
       "title": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
       "summary": "A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an intervention from a UN committee.",
       "url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf",
@@ -354,48 +408,12 @@
       "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
     },
     {
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "विश्व",
-      "publishedAt": "Sat, 26 Dec 2026 16:48:08 GMT",
-      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
-    },
-    {
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "विश्व",
-      "publishedAt": "Sat, 26 Dec 2026 16:14:23 GMT",
-      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
-    },
-    {
       "title": "Russians snap up new homes built on Ukraine 'graveyard'",
       "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
       "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
       "source": "DW News",
       "category": "विश्व",
       "publishedAt": "2026-12-26T16:03:00Z",
-      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
-    },
-    {
-      "title": "Fact check: Did you fall for these viral fakes in 2026?",
-      "summary": "From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year.",
-      "url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "category": "विश्व",
-      "publishedAt": "2026-12-26T15:50:00Z",
-      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
-    },
-    {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "विश्व",
-      "publishedAt": "Sat, 26 Dec 2026 15:19:58 GMT",
       "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
     },
     {
@@ -849,15 +867,6 @@
       "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
     },
     {
-      "title": "The courage to speak out and defend human rights",
-      "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
-      "source": "UN News",
-      "category": "अंतरराष्ट्रीय संस्था",
-      "publishedAt": "Sun, 20 Dec 2026 12:00:00 +0000",
-      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
-    },
-    {
       "title": "Austrian aid group supports Romania's poorest children",
       "summary": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
       "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf",
@@ -892,15 +901,6 @@
       "category": "विश्व",
       "publishedAt": "2026-12-19T07:24:00Z",
       "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
-    },
-    {
-      "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-      "summary": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.",
-      "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf",
-      "source": "DW News",
-      "category": "विश्व",
-      "publishedAt": "2026-12-18T17:33:00Z",
-      "rightsNote": "शीर्षक/लिंक/सीमित विवरण; मूल लेख का पूर्ण पाठ या फोटो इस फ़ीड से पुनर्प्रकाशित न करें।"
     }
   ],
   "sourceResults": [
@@ -917,12 +917,12 @@
     {
       "source": "BBC World",
       "ok": true,
-      "count": 24
+      "count": 23
     },
     {
       "source": "DW News",
       "ok": true,
-      "count": 123
+      "count": 122
     }
   ],
   "editorialNotice": "समाचार अपने शब्दों में हिंदी में लिखें। पूर्ण एजेंसी लेख, फोटो या वीडियो तभी पुनर्प्रकाशित करें जब अधिकार स्पष्ट रूप से उपलब्ध हों। सभी रिकॉर्ड संपादकीय समीक्षा के लिए हैं।"
